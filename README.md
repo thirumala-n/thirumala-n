@@ -1,80 +1,53 @@
-# 👋 Hi, I'm Nemberu Thirumala
+# Hi, I'm Nemberu Thirumala
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=450&lines=Java+Backend+Developer;B.Tech+CSE+Student;Spring+Boot+%7C+REST+APIs;Learning+by+Building" alt="Typing SVG" />
-</div>
+Final-year B.Tech Computer Science and Engineering student graduating in 2027. I build web applications with Java, Spring Boot, React, and MySQL, with a focus on backend development, REST APIs, and authentication.
 
----
+## Featured Projects
 
-## 🚀 About Me
+### RentEasy — House Rental Platform
+**Java 21 · Spring Boot · Spring Security · Spring Data JPA · MySQL · React · Razorpay**
 
-I am a B.Tech Computer Science Engineering student with a strong interest in **backend development using Java and Spring Boot**.  
-I focus on building **clean, maintainable, and database-driven applications**, while continuously strengthening my fundamentals in core computer science subjects.
+- Built a rental platform for listing, searching, and booking properties.
+- Implemented JWT authentication and role-based access for tenants, property owners, and administrators.
+- Modeled users, properties, and bookings with Spring Data JPA.
+- Integrated Razorpay into the booking flow for online payments.
 
-- 🔭 Currently working on **Java & Spring Boot backend projects**
-- 🌱 Learning **Spring Boot, RESTful API design, and database optimization**
-- 👯 Open to collaborating on **Java-based open-source projects**
-- 💬 Comfortable discussing **Java, MySQL, JDBC, REST APIs**
-- 📫 Email: **nthirumala2274@gmail.com**
-- 🎓 B.Tech CSE | **CGPA: 8.0**
+### Campus Connect — Student Community Platform
+**Java 21 · Spring Boot · Spring Security · MySQL · React · WebSockets**
 
----
+- Built a college-only platform for student posts, campus events, and placement updates.
+- Restricted registration to institutional email domains and secured accounts with JWT authentication.
+- Used WebSockets to send real-time notifications for new posts and campus events.
 
-## 🛠️ Technical Skills
+## Technical Skills
 
-### Programming Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+| Area | Skills |
+| --- | --- |
+| Languages | Java, Python, SQL |
+| Backend | Spring Boot, Spring Security, Spring Data JPA, REST APIs, JWT, WebSockets |
+| Database | MySQL |
+| Frontend | React, HTML, CSS, JavaScript |
+| Tools | Git, GitHub, Maven, Postman |
 
-### Web & Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+## Education
 
-### Backend & Databases
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JDBC](https://img.shields.io/badge/JDBC-007396?style=for-the-badge&logo=java&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-blue?style=for-the-badge)
+**B.Tech in Computer Science and Engineering**  
+Rajeev Gandhi Memorial College of Engineering and Technology, Nandyal  
+2023–2027 · CGPA: 8.0/10
 
-### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white)
+## Certifications
 
----
+- HackerRank — Java (Basic)
+- HackerRank — SQL (Intermediate)
+- Microsoft Certified: Azure AI Fundamentals (AI-900)
+- EduSkills — Java Full Stack Development
+- NPTEL — Modern Programming in C++
+- NPTEL — Internet of Things
 
-## 📌 Featured Projects
+## Links
 
-### 🔹 Task Management Application
-**Core Java | JDBC | MySQL**
-
-- Developed a console-based task management system using Core Java
-- Implemented CRUD operations with MySQL using JDBC
-- Designed relational database schema for persistent storage
-- Applied validation and structured exception handling
-
-🔗 Repository: https://github.com/thirumala-n
-
----
-
-### 🔹 Portfolio Website
-**HTML | CSS | JavaScript**
-
-- Built a responsive personal portfolio website
-- Implemented structured sections for skills, projects, and contact details
-- Deployed using GitHub Pages
-
-🔗 Live: https://thirumala-n.github.io  
-🔗 Repository: https://github.com/thirumala-n
-
----
-
-## 📜 Certifications
-
-- 🎓 **Microsoft Azure AI Fundamentals (AI-900)** – Microsoft Azure
-- 🎓 **Modern Programming in C++** – NPTEL
-- 🎓 **Internet of Things** – NPTEL
-- 🎓 **Soft Skills** –
+- [linkedin.com/in/thirumala-n](https://www.linkedin.com/in/thirumala-n)
+- [github.com/thirumala-n](https://github.com/thirumala-n)
+- [thirumala-n.github.io](https://thirumala-n.github.io)
+- [leetcode.com/u/thirumala-n](https://leetcode.com/u/thirumala-n)
+- [nthirumala2274@gmail.com](mailto:nthirumala2274@gmail.com)
